@@ -1,0 +1,8 @@
+<svg width="106" height="106" viewBox="0 0 106 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="53" cy="53" r="53" fill="#C792FF"/>
+<line x1="28" y1="39.9202" x2="43.8787" y2="24.0415" stroke="#6F528F" stroke-width="3" stroke-linecap="round"/>
+<line x1="1.5" y1="-1.5" x2="23.9558" y2="-1.5" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 44 42)" stroke="#6F528F" stroke-width="3" stroke-linecap="round"/>
+<line x1="62" y1="39.9202" x2="77.8787" y2="24.0415" stroke="#6F528F" stroke-width="3" stroke-linecap="round"/>
+<line x1="1.5" y1="-1.5" x2="23.9558" y2="-1.5" transform="matrix(-0.707107 -0.707107 -0.707107 0.707107 78 42)" stroke="#6F528F" stroke-width="3" stroke-linecap="round"/>
+<path d="M38.5 57.5C42.8333 51.8333 54.4 43.9 66 57.5" stroke="#6F528F" stroke-width="3" stroke-linecap="round"/>
+</svg>
